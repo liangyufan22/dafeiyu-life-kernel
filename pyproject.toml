@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dafeiyu-life-kernel"
+version = "0.1.0"
+description = "自主性内核：事件流、全局工作区、意图板状态流转与结构化反思的独立实现"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+
+[tool.setuptools]
+py-modules = ["dafeiyu_life_kernel"]
